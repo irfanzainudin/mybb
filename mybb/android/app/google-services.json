@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "525100777741",
+    "project_id": "mybloodbuddie",
+    "storage_bucket": "mybloodbuddie.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525100777741:android:43220e0f6491cf7304f044",
+        "android_client_info": {
+          "package_name": "com.example.mybb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDu04AdJDMyyy8Kctap8YhT9Ceeob5HOnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
